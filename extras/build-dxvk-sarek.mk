@@ -23,8 +23,8 @@ DXVK_SAREK_arm64ec_MESON_ARGS = --bindir=$(DXVK_SAREK_arm64ec_DST)/lib/wine/dxvk
 DXVK_SAREK_arm64ec_MESON_ARGS += -Denable_ddraw=false
 DXVK_SAREK_HOST_DEPENDS = glslang
 
-DXVK_SAREK_i386_CFLAGS = -O3 -mno-avx $(i386_SANITY_FLAGS)
-DXVK_SAREK_x86_64_CFLAGS = -O3 -mno-avx
+DXVK_SAREK_i386_CFLAGS = -O3 $(i386_SANITY_FLAGS)
+DXVK_SAREK_x86_64_CFLAGS = -O3
 DXVK_SAREK_CPPFLAGS = -msse -msse2
 DXVK_SAREK_LDFLAGS = -static -static-libgcc -static-libstdc++
 
